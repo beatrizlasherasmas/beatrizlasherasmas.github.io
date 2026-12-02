@@ -38,6 +38,16 @@ nav_order: 2
   }
   .paper-title a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--global-theme-color); }
   .paper-title a:hover { color: var(--global-theme-color); }
+  .paper-title .tag {
+    display: block;
+    width: fit-content;
+    margin: 0.3rem 0 0;
+  }
+  a.tag:hover {
+    background-color: var(--global-theme-color);
+    color: var(--global-hover-text-color, #fff);
+    text-decoration: none;
+  }
   .tag {
     display: inline-block;
     font-size: 0.75rem;
@@ -54,8 +64,8 @@ nav_order: 2
 <h2>Peer-reviewed Publications</h2>
 
 <div class="paper">
-  <div class="paper-title"><a href="https://doi.org/10.1080/17457289.2026.2761932" target="_blank">Sophisticated, Yet Biased? The Role of Political Sophistication and Partisan Strength in Perceptions of Party Positions and Projection Effects</a></div>
-  <div class="paper-meta"><em>Journal of Elections, Public Opinion and Parties</em> (2026). <span class="tag">Open access</span></div>
+  <div class="paper-title">Sophisticated, Yet Biased? The Role of Political Sophistication and Partisan Strength in Perceptions of Party Positions and Projection Effects</div>
+  <div class="paper-meta"><em>Journal of Elections, Public Opinion and Parties</em> (2026). <a class="tag" href="https://doi.org/10.1080/17457289.2026.2761932" target="_blank">Open access</a></div>
   <details>
     <summary>Abstract</summary>
     <div class="abstract-text">

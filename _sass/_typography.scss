@@ -49,6 +49,14 @@ table.table a {
   }
 }
 
+// Underline links inside page text so they stand out without relying on colour (colour-blind friendly)
+article p a,
+article li a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
 .table-dark {
   background-color: transparent;
   &.table-bordered {
